@@ -24,24 +24,17 @@ export const PROJECTS = [
     githubUrl: 'https://github.com/vitalielozan/VitalFlix',
   },
   {
-    title: 'E-Commerce Website',
-    id: 'e-commerce',
+    title: 'OrdnungPilot APP',
+    id: 'ordnungpilot',
     category: 'Full stack',
-    focus: 'Product browsing & cart flow',
-    image: new URL('../assets/projects/e-commerce.jpeg', import.meta.url).href,
+    focus: 'Deadline Tracking & Email Reminders',
+    image: new URL('../assets/projects/ordnungpilot.jpeg', import.meta.url)
+      .href,
     description:
-      'MERN learning project featuring product browsing, cart flow, and admin-oriented capabilities. Focused on end-to-end architecture, secure authentication patterns, and deployment.',
-    technologies: [
-      'HTML',
-      'CSS',
-      'JavaScript',
-      'React',
-      'Node.js',
-      'Express.js',
-      'MongoDB',
-    ],
-    demoUrl: 'https://e-commerce-mern-app-jes3.onrender.com',
-    githubUrl: 'https://github.com/vitalielozan/E-Commerce-MERN-App',
+      'A smart deadline management application designed to help users organize important dates, track upcoming deadlines, and receive timely email reminders. Features an intuitive dashboard and calendar for staying organized.',
+    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'NextJS', 'Node.js'],
+    demoUrl: '#',
+    githubUrl: 'https://github.com/vitalielozan/OrdnungPilot',
   },
   {
     title: 'Task Management App',
