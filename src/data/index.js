@@ -111,8 +111,8 @@ export const EXPERIENCES = [
 
 export const CONTACT = {
   address: 'Germany',
-  phoneNo: '+49 176 45 95 3071',
-  email: 'vitalielozan17@outlook.com',
+  phoneNo: '+49 123 45 67 89',
+  email: 'vitalielozan@example.com',
   preferredChannel: 'Email or LinkedIn',
 };
 
