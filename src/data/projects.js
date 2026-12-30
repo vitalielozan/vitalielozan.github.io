@@ -1,5 +1,18 @@
 export const PROJECTS = [
   {
+    title: 'OrdnungPilot APP',
+    id: 'ordnungpilot',
+    category: 'Full stack',
+    focus: 'Deadline Tracking & Email Reminders',
+    image: new URL('../assets/projects/ordnungpilot.jpeg', import.meta.url)
+      .href,
+    description:
+      'A smart deadline management application designed to help users organize important dates, track upcoming deadlines, and receive timely email reminders. Features an intuitive dashboard and calendar for staying organized.',
+    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'NextJS', 'Node.js'],
+    demoUrl: '#',
+    githubUrl: 'https://github.com/vitalielozan/OrdnungPilot',
+  },
+  {
     title: 'Quiz App',
     id: 'quiz-app',
     category: 'Applications',
@@ -22,19 +35,6 @@ export const PROJECTS = [
     technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind'],
     demoUrl: 'https://vital-flix.vercel.app/',
     githubUrl: 'https://github.com/vitalielozan/VitalFlix',
-  },
-  {
-    title: 'OrdnungPilot APP',
-    id: 'ordnungpilot',
-    category: 'Full stack',
-    focus: 'Deadline Tracking & Email Reminders',
-    image: new URL('../assets/projects/ordnungpilot.jpeg', import.meta.url)
-      .href,
-    description:
-      'A smart deadline management application designed to help users organize important dates, track upcoming deadlines, and receive timely email reminders. Features an intuitive dashboard and calendar for staying organized.',
-    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'NextJS', 'Node.js'],
-    demoUrl: '#',
-    githubUrl: 'https://github.com/vitalielozan/OrdnungPilot',
   },
   {
     title: 'Task Management App',

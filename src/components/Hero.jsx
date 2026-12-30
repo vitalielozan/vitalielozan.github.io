@@ -1,6 +1,6 @@
 import { motion as Motion } from 'framer-motion';
 import { LuArrowUpRight } from 'react-icons/lu';
-import profileImg from '@/assets/profileImg.jpg';
+import profileImg from '@/assets/ProfileImg.png';
 import {
   HERO_CONTENT,
   HERO_PITCH,

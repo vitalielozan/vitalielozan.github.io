@@ -68,20 +68,20 @@ export const SOCIAL_LINK = [
 
 export const EXPERIENCES = [
   {
-    year: '2024 - Present',
-    role: 'Frontend Development Student',
-    company: 'TeachBit.ro',
-    description:
-      'Building production-style projects with React, Tailwind CSS, and modern JavaScript. Focused on reusable components, responsive layouts, and cleaner architecture for maintainable UI code.',
-    technologies: ['HTML', 'CSS', 'JavaScript', 'React.js'],
-  },
-  {
     year: '2025 - Present',
     role: 'Network Engineering & Cybersecurity Student',
     company: 'Cisco Networking Academy',
     description:
       'Developing practical networking knowledge through CLI configuration, packet analysis, and simulated infrastructures. Expanding into Linux workflows and Python-based automation for future infrastructure roles.',
     technologies: ['CCNA', 'Linux', 'CLI', 'Cisco Packet Tracer', 'Python'],
+  },
+  {
+    year: '2024 - 2025',
+    role: 'Frontend Development Student',
+    company: 'TeachBit.ro',
+    description:
+      'Building production-style projects with React, Tailwind CSS, and modern JavaScript. Focused on reusable components, responsive layouts, and cleaner architecture for maintainable UI code.',
+    technologies: ['HTML', 'CSS', 'JavaScript', 'React.js'],
   },
   {
     year: '2017 - 2024',
