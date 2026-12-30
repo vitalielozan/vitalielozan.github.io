@@ -4,7 +4,7 @@ export const PROJECTS = [
     id: 'ordnungpilot',
     category: 'Full stack',
     focus: 'Deadline Tracking & Email Reminders',
-    image: new URL('../assets/projects/ordnungpilot.jpeg', import.meta.url)
+    image: new URL('../assets/projects/ordnungpilot.webp', import.meta.url)
       .href,
     description:
       'A smart deadline management application designed to help users organize important dates, track upcoming deadlines, and receive timely email reminders. Features an intuitive dashboard and calendar for staying organized.',
@@ -13,11 +13,36 @@ export const PROJECTS = [
     githubUrl: 'https://github.com/vitalielozan/OrdnungPilot',
   },
   {
+    title: 'Frizeria Xely',
+    id: 'frizeria-xely',
+    category: 'Websites',
+    focus: 'Services & mobile navigation',
+    image: new URL('../assets/projects/frizeria-xely.webp', import.meta.url)
+      .href,
+    description:
+      'Brand-focused website for a local barbershop, designed with a mobile-first approach. Showcases services, pricing, and team presentation with polished transitions and clear navigation.',
+    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind'],
+    demoUrl: 'https://www.frizeria-xely.com/',
+    githubUrl: 'https://github.com/vitalielozan/Frizeria-Xely',
+  },
+  {
+    title: 'Spedition Prottengeier',
+    id: 'spedition-prottengeier',
+    category: 'Websites',
+    focus: 'Company & service presentation',
+    image: new URL('../assets/projects/sped-prott.webp', import.meta.url).href,
+    description:
+      'Corporate presentation website for a transportation company. Built to communicate services and trust signals through structured content and responsive, performance-oriented UI.',
+    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind'],
+    demoUrl: 'https://www.spedition-prottengeier.com/',
+    githubUrl: 'https://github.com/vitalielozan/SpeditionProttengeier',
+  },
+  {
     title: 'Quiz App',
     id: 'quiz-app',
     category: 'Applications',
     focus: 'Quiz flow & scoring',
-    image: new URL('../assets/projects/quiz-app.jpeg', import.meta.url).href,
+    image: new URL('../assets/projects/quiz-app.webp', import.meta.url).href,
     description:
       'Interactive quiz experience built with React. Features smooth progression, instant scoring, and responsive layouts while exercising clean component-driven state management.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Bootstrap'],
@@ -29,7 +54,7 @@ export const PROJECTS = [
     id: 'vitalflix',
     category: 'Applications',
     focus: 'API integration & local storage',
-    image: new URL('../assets/projects/vital-flix.jpeg', import.meta.url).href,
+    image: new URL('../assets/projects/vital-flix.webp', import.meta.url).href,
     description:
       'Movie discovery app using a public API with local favorite persistence via localStorage. Built for fast browsing, practical state handling, and clean responsive behavior.',
     technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind'],
@@ -41,7 +66,7 @@ export const PROJECTS = [
     id: 'task-manager',
     category: 'Full stack',
     focus: 'Task management & CRUD',
-    image: new URL('../assets/projects/todotasks.jpeg', import.meta.url).href,
+    image: new URL('../assets/projects/todotasks.webp', import.meta.url).href,
     description:
       'Task manager designed to improve daily planning with CRUD flows and intuitive UI states. Built as a full-stack training project with practical deployment workflows.',
     technologies: [
@@ -57,36 +82,11 @@ export const PROJECTS = [
     githubUrl: 'https://github.com/vitalielozan/ToDoList-APP-React-JS',
   },
   {
-    title: 'Frizeria Xely',
-    id: 'frizeria-xely',
-    category: 'Websites',
-    focus: 'Services & mobile navigation',
-    image: new URL('../assets/projects/frizeria-xely.jpeg', import.meta.url)
-      .href,
-    description:
-      'Brand-focused website for a local barbershop, designed with a mobile-first approach. Showcases services, pricing, and team presentation with polished transitions and clear navigation.',
-    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind'],
-    demoUrl: 'https://www.frizeria-xely.com/',
-    githubUrl: 'https://github.com/vitalielozan/Frizeria-Xely',
-  },
-  {
-    title: 'Spedition Prottengeier',
-    id: 'spedition-prottengeier',
-    category: 'Websites',
-    focus: 'Company & service presentation',
-    image: new URL('../assets/projects/sped-prott.jpeg', import.meta.url).href,
-    description:
-      'Corporate presentation website for a transportation company. Built to communicate services and trust signals through structured content and responsive, performance-oriented UI.',
-    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind'],
-    demoUrl: 'https://www.spedition-prottengeier.com/',
-    githubUrl: 'https://github.com/vitalielozan/SpeditionProttengeier',
-  },
-  {
     title: 'Dental Practice Information',
     id: 'dental-practices',
     category: 'Full stack',
     focus: 'Clinic directory & reviews',
-    image: new URL('../assets/projects/denta-find.jpeg', import.meta.url).href,
+    image: new URL('../assets/projects/denta-find.webp', import.meta.url).href,
     description:
       'A fullstack web application for browsing dental clinics, viewing details, and adding ratings and comments. The project is split into two main parts: a Node.js/Express backend and a React frontend.',
     technologies: [
