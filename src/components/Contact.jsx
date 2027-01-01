@@ -15,6 +15,7 @@ export default function Contact({ c }) {
                 ' gap-2 px-2 min-w-0'
               }
               href={url}
+              target='_blank'
             >
               {createElement(icon)}
               {name}
