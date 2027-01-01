@@ -1,118 +1,169 @@
-export const PROJECTS = [
-  {
-    title: 'OrdnungPilot APP',
-    id: 'ordnungpilot',
-    category: 'Full stack',
-    focus: 'Deadline Tracking & Email Reminders',
-    image: new URL('../assets/projects/ordnungpilot.webp', import.meta.url)
-      .href,
-    description:
-      'A smart deadline management application designed to help users organize important dates, track upcoming deadlines, and receive timely email reminders. Features an intuitive dashboard and calendar for staying organized.',
-    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'NextJS', 'Node.js'],
-    demoUrl: '#',
-    githubUrl: 'https://github.com/vitalielozan/OrdnungPilot',
-  },
-  {
-    title: 'Frizeria Xely',
-    id: 'frizeria-xely',
-    category: 'Websites',
-    focus: 'Services & mobile navigation',
-    image: new URL('../assets/projects/frizeria-xely.webp', import.meta.url)
-      .href,
-    description:
-      'Brand-focused website for a local barbershop, designed with a mobile-first approach. Showcases services, pricing, and team presentation with polished transitions and clear navigation.',
-    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind'],
-    demoUrl: 'https://www.frizeria-xely.com/',
-    githubUrl: 'https://github.com/vitalielozan/Frizeria-Xely',
-  },
-  {
-    title: 'Spedition Prottengeier',
-    id: 'spedition-prottengeier',
-    category: 'Websites',
-    focus: 'Company & service presentation',
-    image: new URL('../assets/projects/sped-prott.webp', import.meta.url).href,
-    description:
-      'Corporate presentation website for a transportation company. Built to communicate services and trust signals through structured content and responsive, performance-oriented UI.',
-    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind'],
-    demoUrl: 'https://www.spedition-prottengeier.com/',
-    githubUrl: 'https://github.com/vitalielozan/SpeditionProttengeier',
-  },
-  {
-    title: 'Quiz App',
-    id: 'quiz-app',
-    category: 'Applications',
-    focus: 'Quiz flow & scoring',
-    image: new URL('../assets/projects/quiz-app.webp', import.meta.url).href,
-    description:
-      'Interactive quiz experience built with React. Features smooth progression, instant scoring, and responsive layouts while exercising clean component-driven state management.',
-    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Bootstrap'],
-    demoUrl: 'https://quiz-app-react-js-beta.vercel.app/',
-    githubUrl: 'https://github.com/vitalielozan/Quiz-App-ReactJS',
-  },
-  {
-    title: 'Movie App',
-    id: 'vitalflix',
-    category: 'Applications',
-    focus: 'API integration & local storage',
-    image: new URL('../assets/projects/vital-flix.webp', import.meta.url).href,
-    description:
-      'Movie discovery app using a public API with local favorite persistence via localStorage. Built for fast browsing, practical state handling, and clean responsive behavior.',
-    technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind'],
-    demoUrl: 'https://vital-flix.vercel.app/',
-    githubUrl: 'https://github.com/vitalielozan/VitalFlix',
-  },
-  {
-    title: 'Task Management App',
-    id: 'task-manager',
-    category: 'Full stack',
-    focus: 'Task management & CRUD',
-    image: new URL('../assets/projects/todotasks.webp', import.meta.url).href,
-    description:
-      'Task manager designed to improve daily planning with CRUD flows and intuitive UI states. Built as a full-stack training project with practical deployment workflows.',
-    technologies: [
-      'HTML',
-      'CSS',
-      'React',
-      'JavaScript',
-      'Node.js',
-      'Express.js',
-      'MongoDB',
-    ],
-    demoUrl: 'https://todolist-app-react-js.onrender.com',
-    githubUrl: 'https://github.com/vitalielozan/ToDoList-APP-React-JS',
-  },
-  {
-    title: 'Dental Practice Information',
-    id: 'dental-practices',
-    category: 'Full stack',
-    focus: 'Clinic directory & reviews',
-    image: new URL('../assets/projects/denta-find.webp', import.meta.url).href,
-    description:
-      'A fullstack web application for browsing dental clinics, viewing details, and adding ratings and comments. The project is split into two main parts: a Node.js/Express backend and a React frontend.',
-    technologies: [
-      'HTML',
-      'CSS',
-      'JavaScript',
-      'React',
-      'Tailwind',
-      'Node.js',
-      'Express.js',
-      'MongoDB',
-    ],
-    demoUrl: 'https://dental-practices-info.onrender.com',
-    githubUrl: 'https://github.com/vitalielozan/Dental-Practices-Info',
-  },
-];
-
-export const PROJECT_CATEGORIES = [
-  'All',
-  'Websites',
-  'Applications',
-  'Full stack',
-];
-
-export function filterProjects(category) {
-  return category === 'All'
-    ? PROJECTS
-    : PROJECTS.filter((project) => project.category === category);
+﻿export function webProjects(t) {
+  return [
+    {
+      id: 'ordnungpilot',
+      title: 'OrdnungPilot',
+      categories: [3],
+      featured: true,
+      technologies: [
+        'HTML',
+        'CSS',
+        'JavaScript',
+        'React',
+        'Next.js',
+        'Node.js',
+      ],
+      image: new URL('../assets/projects/ordnungpilot.webp', import.meta.url)
+        .href,
+      copy: t(
+        [
+          'Fristenverwaltung mit Kalender und E-Mail-Erinnerungen.',
+          'Das Dashboard bündelt anstehende Termine. Der Kalender zeigt, wie sie sich über den Monat verteilen.',
+        ],
+        [
+          'Deadline tracking with calendar and email reminders.',
+          'The dashboard brings upcoming deadlines together, while the calendar shows how they fall across the month.',
+        ],
+      ),
+    },
+    {
+      id: 'frizeria-xely',
+      title: 'Frizeria Xely',
+      categories: [4],
+      featured: false,
+      technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind CSS'],
+      image: new URL('../assets/projects/frizeria-xely.webp', import.meta.url)
+        .href,
+      demoUrl: 'https://www.frizeria-xely.com/',
+      copy: t(
+        [
+          'Mobile Website für einen Friseursalon.',
+          'Die Navigation führt auf kleinen Bildschirmen direkt zu Leistungen, Preisen und Team.',
+        ],
+        [
+          'Mobile-first website for a local barbershop.',
+          'Mobile navigation gives visitors direct access to services, prices and team profiles.',
+        ],
+      ),
+    },
+    {
+      id: 'spedition-prottengeier',
+      title: 'Spedition Prottengeier',
+      categories: [4],
+      featured: false,
+      technologies: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+      image: new URL('../assets/projects/sped-prott.webp', import.meta.url)
+        .href,
+      demoUrl: 'https://www.spedition-prottengeier.com/',
+      copy: t(
+        [
+          'Responsive Unternehmenswebsite für eine Spedition.',
+          'Die Seitenstruktur trennt das Firmenprofil von den Transportleistungen, damit Besucher gezielt Informationen finden.',
+        ],
+        [
+          'Responsive company website for a transport business.',
+          'The navigation separates company information from transport services so visitors can find the right information quickly.',
+        ],
+      ),
+    },
+    {
+      id: 'quiz-app',
+      title: 'Quiz App',
+      categories: [4],
+      featured: false,
+      technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Bootstrap'],
+      image: new URL('../assets/projects/quiz-app.webp', import.meta.url).href,
+      demoUrl: 'https://quiz-app-react-js-beta.vercel.app/',
+      githubUrl: 'https://github.com/vitalielozan/Quiz-App-ReactJS',
+      copy: t(
+        [
+          'Interaktives Quiz mit direkter Auswertung.',
+          'React verwaltet die aktuelle Frage und den Punktestand während des Durchlaufs.',
+        ],
+        [
+          'Interactive quiz with instant scoring.',
+          'React tracks the current question and updates the score as the user progresses.',
+        ],
+      ),
+    },
+    {
+      id: 'vitalflix',
+      title: 'Vital Flix · Movie App',
+      categories: [4],
+      featured: false,
+      technologies: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind CSS'],
+      image: new URL('../assets/projects/vital-flix.webp', import.meta.url)
+        .href,
+      demoUrl: 'https://vital-flix.vercel.app/',
+      githubUrl: 'https://github.com/vitalielozan/VitalFlix',
+      copy: t(
+        [
+          'Filmsuche mit persönlicher Favoritenliste.',
+          'Filmdaten kommen über eine öffentliche API. Favoriten bleiben über localStorage im Browser gespeichert.',
+        ],
+        [
+          'Movie discovery with a personal favourites list.',
+          'A public API supplies movie data. The browser keeps favourites between visits using localStorage.',
+        ],
+      ),
+    },
+    {
+      id: 'task-manager',
+      title: 'Task Management App',
+      categories: [3],
+      featured: false,
+      technologies: [
+        'HTML',
+        'CSS',
+        'React',
+        'JavaScript',
+        'Node.js',
+        'Express.js',
+        'MongoDB',
+      ],
+      image: new URL('../assets/projects/todotasks.webp', import.meta.url).href,
+      demoUrl: 'https://todolist-app-react-js.onrender.com',
+      githubUrl: 'https://github.com/vitalielozan/ToDoList-APP-React-JS',
+      copy: t(
+        [
+          'Full-Stack-Lernprojekt für die tägliche Aufgabenplanung.',
+          'Über die React-Oberfläche lassen sich Aufgaben anlegen, lesen, ändern und löschen. Express verbindet die Anwendung mit MongoDB.',
+        ],
+        [
+          'Full-stack training project for daily planning.',
+          'The React interface supports creating, reading, updating and deleting tasks. Express connects the app to MongoDB.',
+        ],
+      ),
+    },
+    {
+      id: 'dental-practices',
+      title: 'Dental Practice Information',
+      categories: [3],
+      featured: true,
+      technologies: [
+        'HTML',
+        'CSS',
+        'JavaScript',
+        'React',
+        'Tailwind CSS',
+        'Node.js',
+        'Express.js',
+        'MongoDB',
+      ],
+      image: new URL('../assets/projects/denta-find.webp', import.meta.url)
+        .href,
+      demoUrl: 'https://dental-practices-info.onrender.com',
+      githubUrl: 'https://github.com/vitalielozan/Dental-Practices-Info',
+      copy: t(
+        [
+          'Verzeichnis von Zahnarztpraxen mit Bewertungen.',
+          'Im React-Frontend können Nutzer Praxisdetails lesen, Bewertungen abgeben und Kommentare schreiben. Das Backend nutzt Node.js und Express.',
+        ],
+        [
+          'Dental directory with ratings and reviews.',
+          'Users browse clinic details, rate practices and post comments in React. Node.js and Express power the backend.',
+        ],
+      ),
+    },
+  ].sort((a, b) => Number(b.featured) - Number(a.featured));
 }

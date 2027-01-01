@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap');
 
 @import 'tailwindcss';
 
@@ -40,7 +40,7 @@
 
   body {
     margin: 0;
-    min-width: 320px;
+
     min-height: 100vh;
     font-family: 'Public Sans', sans-serif;
     color: hsl(var(--text));
@@ -105,7 +105,7 @@
   .section-wrap::before {
     content: '';
     position: absolute;
-    inset: -0.45rem -0.55rem;
+    inset: -0.45rem 0;
     border-radius: 2rem;
     background:
       radial-gradient(
@@ -196,5 +196,131 @@
 
   .project-image {
     @apply h-52 w-full object-cover sm:h-56;
+  }
+}
+
+@layer components {
+  html {
+    scroll-padding-top: 6.25rem;
+  }
+  :focus-visible {
+    outline: 3px solid hsl(var(--brand-alt));
+    outline-offset: 3px;
+  }
+  button,
+  summary {
+    cursor: pointer;
+  }
+  section,
+  article,
+  .panel {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  #links {
+    @apply hidden items-center gap-5 text-sm font-medium text-muted lg:flex;
+  }
+  #links a {
+    @apply border-b-2 border-transparent py-2 hover:text-brand;
+  }
+  nav [aria-pressed='true'],
+  #links [aria-current] {
+    @apply text-brand;
+  }
+  #links [aria-current] {
+    @apply border-brand;
+  }
+  nav button + button {
+    @apply border-l border-line;
+  }
+  @media (max-width: 63.999rem) {
+    #links.expanded {
+      @apply absolute inset-x-0 top-full flex max-h-[calc(100dvh-5rem)] flex-col items-stretch gap-1 overflow-auto border-b border-line bg-site-bg px-6 py-3 shadow-xl;
+    }
+  }
+  .pair,
+  .skills {
+    @apply mt-7 grid gap-6 md:grid-cols-2;
+  }
+  #homelab .pair {
+    @apply items-start;
+  }
+  .skills {
+    @apply lg:grid-cols-6;
+  }
+  .skills article {
+    @apply lg:col-span-2;
+  }
+  .skills article:nth-child(-n + 2) {
+    @apply lg:col-span-3;
+  }
+  .projects {
+    @apply xl:grid-cols-3;
+  }
+  .projects article.featured {
+    @apply ring-brand/25;
+  }
+  .panel {
+    @apply p-5 sm:p-6;
+  }
+  .panel h3 {
+    @apply my-2 text-xl font-semibold leading-tight sm:text-2xl;
+  }
+  .panel h4 {
+    @apply mt-4 mb-1 font-semibold text-brand-alt;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold tracking-widest text-brand-alt uppercase;
+  }
+  details {
+    @apply mt-4 border-t border-line text-sm text-muted;
+  }
+  summary {
+    @apply pt-4 text-base font-semibold text-brand;
+  }
+  details[open] summary {
+    @apply mb-3;
+  }
+  .filters button {
+    @apply rounded-full border border-line bg-surface px-4 py-2.5 text-sm text-muted hover:border-brand;
+  }
+  .filters [aria-pressed='true'] {
+    @apply border-brand bg-brand font-semibold text-site-bg;
+  }
+  .diagram {
+    container-type: inline-size;
+    @apply relative aspect-[400/260] rounded-xl bg-site-bg text-brand;
+    background-image: radial-gradient(#284355 0.8px, transparent 1px);
+    background-size: 14px 14px;
+  }
+  .diagram svg:first-child {
+    width: 100%;
+  }
+  .diagram > :is(button, span) {
+    font-size: clamp(11px, 3.8cqw, 16px);
+    @apply absolute flex h-[23%] w-[41%] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center gap-0.5 rounded-lg border border-line bg-surface font-semibold text-text;
+  }
+  .diagram > :is(button, span) svg {
+    width: 18px;
+    color: hsl(var(--brand));
+  }
+  .diagram button:hover,
+  .diagram [aria-pressed='true'] {
+    @apply border-brand bg-surface-strong text-brand;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      transition: none !important;
+      animation: none !important;
+    }
+    #hero {
+      opacity: 1 !important;
+      transform: none !important;
+    }
   }
 }

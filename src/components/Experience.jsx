@@ -1,62 +1,22 @@
-import { motion as Motion } from 'framer-motion';
-import { EXPERIENCES } from '@/data/index.js';
-
-function Experience() {
+﻿export default function Experience({ c }) {
   return (
-    <Motion.section
-      id='experience'
-      className=''
-      initial={{ opacity: 0, y: 28 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: 0.6 }}
-    >
-      <span className='section-kicker'>Professional Journey</span>
-      <h2 className='section-title'>
-        From systems and logistics to modern frontend
-      </h2>
-      <p className='section-lead'>
-        My path combines technical roots, operational discipline, and a clear
-        transition into software development. Each role contributed practical
-        skills that now shape how I design and build digital products.
-      </p>
-
-      <div className='relative mt-8 pl-6 before:absolute before:inset-y-0 before:left-0 before:w-px before:bg-linear-to-b before:from-transparent before:via-line/80 before:to-transparent'>
-        <div className='grid gap-4'>
-          {EXPERIENCES.map((experience) => (
-            <article
-              key={`${experience.company}-${experience.year}`}
-              className='timeline-item'
-            >
-              <p className='text-xs font-semibold tracking-[0.2em] text-brand uppercase'>
-                {experience.year}
-              </p>
-
-              <h3 className='mt-2 text-xl font-semibold text-text'>
-                {experience.role}
-              </h3>
-
-              <p className='mt-1 text-sm font-medium text-brand-alt'>
-                {experience.company}
-              </p>
-
-              <p className='mt-4 text-sm leading-relaxed text-muted sm:text-base'>
-                {experience.description}
-              </p>
-
-              <div className='mt-4 flex flex-wrap gap-2'>
-                {experience.technologies.map((technology) => (
-                  <span key={technology} className='chip'>
-                    {technology}
-                  </span>
-                ))}
-              </div>
-            </article>
-          ))}
-        </div>
+    <section id='experience'>
+      <h2 className='section-title'>{c.experienceTitle}</h2>
+      <div className='mt-8 ml-3 space-y-4 border-l border-line'>
+        {c.experience.map(([date, title, place, text]) => (
+          <article
+            key={date}
+            className='timeline-item grid gap-2 md:grid-cols-[14rem_1fr]'
+          >
+            <p className='font-semibold text-brand'>{date}</p>
+            <div>
+              <h3 className='text-xl font-semibold'>{title}</h3>
+              <p className='text-brand-alt'>{place}</p>
+              {text && <p className='mt-2 text-muted'>{text}</p>}
+            </div>
+          </article>
+        ))}
       </div>
-    </Motion.section>
+    </section>
   );
 }
-
-export default Experience;
